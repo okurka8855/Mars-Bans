@@ -1,0 +1,4 @@
+kind: wasmer.io/App.v0
+name: Mars-Bans
+owner: okurka8855
+package: .
